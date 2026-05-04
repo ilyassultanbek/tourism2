@@ -1,0 +1,400 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Playwrite+NZ+Guides&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Lobster&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: "Cormorant Garamond", serif;
+    height: 100vh;
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url(images/regbody.jfif);
+    background-size: cover;
+    background-position: center;
+}
+.htwo{
+    text-shadow: 0 0 15px white;
+    text-decoration: none;
+    position: relative;
+    bottom: 100px;
+    color: burlywood;
+    font-size: 40px;
+}
+main{
+    display: flex;
+    height: 100vh;   
+}
+.left{
+    width: 50%;
+    padding: 70px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.left span{
+    border: 0px solid black;
+    border-radius: 20px;
+    padding: 5px 10px;
+    letter-spacing: 5px;
+    color: rgb(0, 0, 0);
+    background: burlywood;
+    font-size: 15px;
+    backdrop-filter: blur(10px);
+    width: fit-content;
+}
+.left h3{
+    
+    font-size: 55px;
+    color: aliceblue;
+}
+.left i{
+    color: burlywood;
+}
+.left p{
+    font-size: 15px;
+    color: aliceblue;
+}
+.left article{
+    display: flex;
+    gap: 25px;
+    position: relative;
+    top: 100px;
+}
+.left article span{
+    border: 0px solid black;
+    border-radius: 20px;
+    padding: 5px 10px;
+    letter-spacing: 5px;
+    color: aliceblue;
+    background: rgba(219, 194, 161, 0.385);
+    font-size: 12px;
+    backdrop-filter: blur(10px);
+    width: fit-content;
+}
+
+
+.right{
+    width: 50%;
+}
+form{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    box-shadow: 0 0 10px white;
+    height: 100%;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(15px);
+    border-radius: 20px;
+}
+.carta{
+    display: flex;
+    width: 80%;
+    border: none ;
+    box-shadow: 0 0 10px burlywood;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(15px);
+    padding: 5px;
+    border-radius: 20px;
+    height: 80px;
+    gap: 10px;
+    transition: all 1s;
+    &:hover{
+        transform: scale(1.1);
+    }
+    
+}
+.cardleft{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 50%;
+    border: none;
+    background: burlywood;
+    height: 70px;
+    
+    border-radius: 20px;
+    text-align: center;
+    transition: all 0.5s;
+    &:hover{
+        transform: scale(1.1);
+    }
+    a{
+        color: black;
+        text-decoration: none;
+        transition: all 0.3s;
+        text-shadow: 0 0 10px white;
+        &:hover{
+            color: rgb(101, 135, 165);
+        }
+    }
+}
+.cardright{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 50%;
+    
+    height: 70px;
+    border-radius: 20px;
+    a{
+        color: black;
+        text-decoration: none;
+        transition: all 0.3s;
+        &:hover{
+            color: rgb(101, 135, 165);
+        }
+    }
+}
+
+.sozder{
+    margin-top: 30px;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    left: -190px;
+    h4{
+       color: white; 
+       font-size: 40px;
+    }
+    p{
+        margin-top: 8px;
+        color:rgb(217, 193, 161);
+    }
+}
+.reg{
+    display: flex;
+    gap: 30px;
+    margin-top: 35px;
+}
+.reg button{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 5px 20px;
+    border-radius: 15px;
+    color: white;
+    width: 300px;
+    border: none;
+    box-shadow: 0 0 10px burlywood;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(15px);
+    transition: all 0.5s;
+    
+    &:hover{
+        background: rgba(255, 255, 255, 0.1);
+        backdrop-filter: blur(25px);
+        transform: scale(1.1);
+    }
+}
+button img{
+    width: 30px;
+}
+.syzyq{
+    display: flex;
+    align-items: center;
+    width: 80%;
+    gap: 10px;
+    margin: 20px 0;
+}
+.syzyq hr{
+    flex: 1;
+    border: none;
+    height: 1px;
+    background-color: burlywood ;
+    
+}
+.syzyq span{
+    color: aliceblue;
+    font-size: 14px;
+}
+
+.registr{
+    display: flex;
+    flex-direction: column;
+    width: 80%;
+}
+.registr p{
+    color: burlywood;
+    letter-spacing: 4px;
+    font-size: 13px;
+}
+.registr input{
+    border-radius: 15px;
+    padding: 10px;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(15px);
+    color: aliceblue;
+    border: none;
+    transition: all 0.5s ease-in-out;
+    &:hover{
+        border: 1px solid burlywood;
+    }
+}
+input::placeholder{
+    color: rgb(173, 176, 179);
+}
+.registr button{
+    margin-top: 40px;
+    border-radius: 35px;
+    padding: 10px;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(15px);
+    color: aliceblue;
+    font-size: 15px;
+    border: none;
+    transition: all 1s;
+    &:hover{
+        transform: scale(1.1);
+        background: rgba(255, 255, 255, 0.1);
+        backdrop-filter: blur(20px);
+    }
+}
+.suraq{
+    display: flex;
+    margin-top: 35px;
+    color: aliceblue;
+    text-shadow: 0 0 10px black;
+    a{
+        color: rgb(82, 132, 176);
+        text-decoration: none;
+        transition: all 0.4s;
+        text-shadow: 0 0 10px bla;
+        &:hover{
+            color: rgb(118, 118, 191);
+        }
+    }
+}
+
+
+@media (max-width: 768px){
+
+    main{
+        flex-direction: column;
+        height: auto;
+    }
+
+    .left, .right{
+        width: 100%;
+        padding: 20px;
+    }
+
+    .left{
+        align-items: center;
+        text-align: center;
+    }
+
+    .htwo{
+        font-size: 25px;
+        bottom: 0;
+    }
+
+    .left h3{
+        font-size: 28px;
+    }
+
+    .left article{
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 10px;
+        top: 20px;
+    }
+
+    form{
+        width: 95%;
+        padding: 20px;
+        height: auto;
+    }
+
+    .carta{
+        flex-direction: column;
+        height: auto;
+        width: 100%;
+    }
+
+    .cardleft, .cardright{
+        width: 100%;
+        height: 50px;
+    }
+
+    .sozder{
+        position: static;
+        text-align: center;
+    }
+
+    .reg{
+        flex-direction: column;
+        width: 100%;
+        gap: 15px;
+    }
+
+    .reg button{
+        width: 100%;
+    }
+
+    .registr{
+        width: 100%;
+    }
+
+    .registr input{
+        width: 100%;
+    }
+
+    .registr button{
+        width: 100%;
+    }
+
+    .syzyq{
+        width: 100%;
+    }
+}
+
+@media (min-width: 769px) and (max-width: 1024px){
+
+    .left, .right{
+        width: 50%;
+        padding: 30px;
+    }
+
+    .left h3{
+        font-size: 40px;
+    }
+
+    .left article{
+        flex-wrap: wrap;
+        gap: 15px;
+        top: 50px;
+    }
+
+    form{
+        width: 90%;
+    }
+
+    .carta{
+        width: 100%;
+    }
+
+    .reg{
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .reg button{
+        width: 45%;
+    }
+
+    .registr{
+        width: 100%;
+    }
+
+    .registr input{
+        width: 100%;
+    }
+}
+

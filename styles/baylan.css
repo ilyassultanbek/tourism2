@@ -1,0 +1,425 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Playwrite+NZ+Guides&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Lobster&display=swap');
+
+body{
+    background-size: cover;
+    background: url(images/body.jfif);
+    font-family: "Cormorant Garamond", serif;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1px 12px;
+    border-radius: 45px;
+    margin: 10px 15px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 1px 2px 10px black;
+    background: rgba(255,255,255,0.2);
+    backdrop-filter: blur(10px);
+    font-family: "Cormorant Garamond", serif;
+}
+header a{
+    text-decoration: none;
+    color: green;
+    transition: all 0.4s;
+    &:hover{
+        color: rgb(5, 70, 5);
+    }
+}
+header h2{
+    font-family: "Cormorant Garamond", serif;
+    font-size: 30px;
+    word-spacing: 100px;
+    color: #99582a;
+    text-shadow: 0 0 10px rgb(255, 255, 255);
+}
+nav{
+    display: flex;    
+    gap: 30px;
+    
+}
+nav a{
+    font-family: "Montserrat", sans-serif;
+    border: 2px none #a2b3ac;
+    padding: 10px 10px;
+    border-radius: 30px;
+    position: relative;
+    left: -400px;
+    text-decoration: none;
+    color: rgb(0, 29, 103);
+    font: 500;
+    transition: all 0.3s ease-in-out;
+    text-shadow: 1px 1px 10px black;
+    display: flex;
+    justify-content: center;
+    background: rgba(255,255,255,0.2);
+    font-size: 15px;
+}
+nav img{
+    width: 15px;
+    height: 15px;
+    object-fit: cover;
+    padding: 1px 12px;
+}
+.search{
+    position: relative;
+    left: -20px;
+    border: 1px solid white;
+    border-radius: 100px;
+    padding: 10px 10px;
+
+}
+nav a:hover{
+    color: rgb(255, 255, 255);
+    background: #6687bc;
+
+}
+
+
+
+
+main{
+    overflow: hidden ;
+    padding: 40px;
+    border-radius: 25px;
+    background-image: 
+    linear-gradient(rgba(30, 60, 90, 0.4), rgba(30, 60, 90, 0.4)),
+    url(images/main.jfif);
+    background-size: cover;
+    background-position: center;
+    box-shadow: 1px 2px 10px black;
+}
+
+
+
+
+
+.kontaktler{
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    padding: 40px;
+}
+.left{
+    width: 50%;
+    flex: 1;
+}
+.kontaktler span{
+    border: 1px solid rgb(75, 171, 75);
+    padding: 5px;
+    border-radius: 15px;
+    background: rgb(80, 172, 80);
+    color: aliceblue;
+    letter-spacing: 3px;
+    font-size: 15px;
+}
+.soz{
+    font-size: 70px;
+    
+    color: aliceblue;
+    font-size: 70px;
+}
+.second{
+    color: white;
+   
+}
+.soz i{
+    color: rgb(73, 172, 73);
+}
+.info{
+    width: 100%;
+    margin-top: 55px;
+}
+
+.item {
+    display: flex;
+    margin-bottom: 50px;
+}
+
+.icon {
+    width: 45px;
+    height: 45px;
+    background: #dcd6cb;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    margin-right: 15px;
+}
+.info h4 {
+    margin: 0;
+    font-size: 14px;
+    color: #3fb449;
+    letter-spacing: 1px;
+}
+
+.info p {
+    margin: 5px 0 0;
+    color: #fffefe;
+}
+.right{
+    flex: 1;
+    width: 50%;
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+}
+form{
+    display: flex;
+    flex-direction: column;
+    padding: 35px;
+}
+.row{
+    display: flex;
+    gap: 15px;
+}
+input, select, textarea{
+    width: 100%;
+    padding: 15px;
+    margin-top: 15px;
+    border-radius: 10px;
+    border: 1px solid white;
+    background: white;
+}
+textarea{
+    height: 120px;
+}
+button{
+    margin-top: 20px;
+    padding: 15px;
+    background-color: rgb(51, 139, 51);
+    color: aliceblue;
+    border: none;
+    border-radius: 10px;
+    transition: all 0.5s;
+    &:hover{
+        background: #00760a;
+    }    
+}
+
+
+
+
+
+
+
+
+.footer {
+    background: #1e2a38;
+    color: white;
+    padding: 40px 20px;
+    margin: 20px;
+    border-radius: 25px;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.footer-box {
+    flex: 1;
+    min-width: 200px;
+}
+
+.footer-box h2, .footer-box h3 {
+    margin-bottom: 15px;
+}
+
+.footer-box p {
+    opacity: 0.8;
+    line-height: 1.5;
+}
+
+.footer-box a {
+    display: block;
+    text-decoration: none;
+    color: #ccc;
+    margin: 5px 0;
+    transition: 0.3s;
+}
+
+.footer-box a:hover {
+    color: #00b894;
+}
+
+.socials {
+    margin-top: 10px;
+}
+
+.socials a {
+    margin-right: 10px;
+    font-size: 14px;
+}
+
+.footer-bottom {
+    text-align: center;
+    margin-top: 20px;
+    border-top: 1px solid #555;
+    padding-top: 15px;
+    font-size: 14px;
+}
+
+
+
+
+
+
+
+@media (max-width: 1024px) {
+    header {
+        border-radius: 20px;
+        margin: 8px 10px;
+    }
+    header h2 {
+        font-size: 22px;
+    }
+    nav {
+        gap: 12px;
+    }
+    nav a {
+        left: 0;
+        font-size: 12px;
+        padding: 7px 8px;
+    }
+    main {
+        padding: 30px 20px;
+    }
+    .kontaktler {
+        padding: 20px;
+        gap: 25px;
+    }
+    .soz {
+        font-size: 48px;
+    }
+    .item {
+        margin-bottom: 30px;
+    }
+    form {
+        padding: 15px;
+    }
+}   
+
+
+@media (max-width: 767px) {
+    header {
+        flex-direction: column;
+        border-radius: 20px;
+        margin: 8px 8px;
+        padding: 10px 15px;
+        gap: 8px;
+    }
+    header h2 {
+        font-size: 20px;
+        word-spacing: normal;
+    }
+    nav {
+        flex-wrap: wrap;
+        gap: 8px;
+        justify-content: center;
+    }
+    nav a {
+        left: 0;
+        font-size: 11px;
+        padding: 6px 10px;
+    }
+    .search {
+        left: 0;
+    }
+    main {
+        padding: 20px 12px;
+        border-radius: 15px;
+    }
+    .kontaktler {
+        flex-direction: column;
+        padding: 15px;
+        gap: 20px;
+    }
+    .left {
+        width: 100%;
+    }
+    .right {
+        width: 100%;
+        padding: 15px;
+    }
+    .soz {
+        font-size: 34px;
+    }
+    .info {
+        margin-top: 25px;
+    }
+    .item {
+        margin-bottom: 20px;
+    }
+    .kontaktler span {
+        font-size: 12px;
+        letter-spacing: 2px;
+    }
+    form {
+        padding: 10px 15px;
+        margin: 10px;
+    }
+    .row {
+        flex-direction: column;
+        margin: 10px;
+        gap: 0;
+    }
+    input, select, textarea {
+        padding: 12px;
+        font-size: 14px;
+    }
+    button {
+        padding: 12px;
+        font-size: 15px;
+    }
+    footer {
+        border-radius: 15px;
+        margin: 8px;
+        font-size: 13px;
+    }
+}
+
+
+@media (max-width: 480px) {
+    header h2 {
+        font-size: 17px;
+    }
+    nav a {
+        font-size: 10px;
+        padding: 5px 7px;
+    }
+    .soz {
+        font-size: 26px;
+    }
+    .icon {
+        width: 38px;
+        height: 38px;
+        font-size: 17px;
+    }
+    .info h4 {
+        font-size: 12px;
+    }
+    .info p {
+        font-size: 13px;
+    }
+    .right {
+        padding: 10px;
+    }
+    form {
+        padding: 5px;
+    }
+    input, select, textarea {
+        padding: 10px;
+        font-size: 13px;
+    }
+}
